@@ -1,6 +1,7 @@
 # Welcome to the FABUI wiki
 
-The FABtotum User Interface (FABUI in short) is the software used to control all the FABtotum Personal Fabricator functionalities
+**FABUI** is the first Operating System in the world completely developed for 3D printing. 
+
 
 **Please use the sidebar on the right to navigate through this WIKI**
 
