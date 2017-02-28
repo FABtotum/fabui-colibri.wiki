@@ -39,14 +39,14 @@ The standard formatting tools built into Windows are limited, as they only allow
 # Mac
 
 # Linux
-## From graphical interface
+### From graphical interface
 
-### Step 1 - Start Disks Utility
+#### Step 1 - Start Disks Utility
 You can prepare your SDCard from the graphical user interface. Go to your application menu. Under **Utilities** find **Disks** and click.
 
 ![Disks](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/linux/linux_gui_1.png)
 
-### Step 2 - Un-mount partitions
+#### Step 2 - Un-mount partitions
 Find your SDCard in the list and click on it.
 If your SDCard already has some content it will be necessary to un-mount all the partitions before continuing. You can do this by clicking the ![stop](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/linux/button_2.png) button. Make sure that partition says "**Not Mounted**".
 Repeat this step for all partitions on yur SDCard.
@@ -63,7 +63,7 @@ A new window will appear. It's important to set **Prtitioning** to **Compatible 
 
 ![Disks](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/linux/linux_gui_6.png)
 
-## Step 4 - Format partition to FAT32
+#### Step 4 - Format partition to FAT32
 The SDCard is almost ready now. Final thing is to create a FAT32 partition over the full SDCard size. Click on the **+** button.
 ![Disks](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/linux/linux_gui_8.png)
 
@@ -74,12 +74,12 @@ Make sure:
 Now click **Create** button and wait until the process is finished.
 ![Disks](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/linux/linux_gui_9.png)
 
-### Step 5 - Done
+#### Step 5 - Done
 Congratulations!!! Your SDCard is ready to copy the [sdcard_latest.zip](http://update.fabtotum.com/colibri/armhf/images/sdcard_latest.zip) content to it.
 
-## From command line
+### From command line
 
-### Step 1 - Identify SDCard device
+#### Step 1 - Identify SDCard device
 First we need to identify which device the SDCard is mapped to. Insert your SDCard into your computer and run the following command
 
 `dmesg | tail -n 15`
@@ -89,7 +89,7 @@ In the output look for lines that look line the ones below. In this case the SDC
     [11197.155999] sd 9:0:0:0: [sdc] 15126528 512-byte logical blocks: (7.74 GB/7.21 GiB)
     [11197.161799]  sdc: sdc1 sdc2 sdc3 sdc4 < sdc5 sdc6 >
 
-### Step 2 - Un-mount partitions
+#### Step 2 - Un-mount partitions
 As the SDCard might have some content on it, there is a big chance the partitions were automatically mounted. Before we make any changes we need to un-mount all the SDCard partitions.
 
 This command will look for the mounted SDCard partitions and un-mount them all.
@@ -98,7 +98,7 @@ This command will look for the mounted SDCard partitions and un-mount them all.
 
 If you get a `umount` usage output it means your SDCard partitions were not mount and you can continue to *Stap 3*.
 
-### Step 3 - Create new partition table
+#### Step 3 - Create new partition table
 To make sure that we have only one partition we need to erase all existing partitions from the SDCard and create only one that we are going to use later.
 
 To do this run the following command
@@ -166,13 +166,13 @@ Type **w** and press the *ENTER* key.
     Calling ioctl() to re-read partition table.
     Syncing disks.
 
-### Step 4 - Format partition to FAT32
+#### Step 4 - Format partition to FAT32
 Our final step is to format the partition create in *Step 3* to FAT32.
 
 To do that run the following command.
 
 `sudo mkfs.vfat /dev/sdc1 -n BOOT -F 32`
 
-### Step 5 - Done
+#### Step 5 - Done
 Congratulations!!! You have made it this far. Your SDCard is ready to copy the [sdcard_latest.zip](http://update.fabtotum.com/colibri/armhf/images/sdcard_latest.zip) content to it.
 
