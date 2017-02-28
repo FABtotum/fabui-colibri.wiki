@@ -15,7 +15,21 @@ The standard formatting tools built into Windows are limited, as they only allow
 3. Launch MiniTool Partition Wizard Free Edition
 ![mini-tool-partitio-wizard](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/windows/mini_tool_partition_wizard/1.png)
 4. Locate your sd card (**Disk 3** in the example) and click on it with right button of the mouse
- 
+5. Click on "Delete All partitions" and confirm it by clicking on "Yes"
+![mini-tool-partitio-wizard](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/windows/mini_tool_partition_wizard/2.png)
+6. Now the sd card is ready to be formatted
+![mini-tool-partitio-wizard](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/windows/mini_tool_partition_wizard/3.png)
+7. Click with right-click of the mouse in highlighted partition with "Unallocated" label and select "Create"
+![mini-tool-partitio-wizard](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/windows/mini_tool_partition_wizard/4.png)
+8. Now is time to crate the new partition
+ 1. Select "**FAT32**" as File System
+ 2. Insert "**boot**" for the partition label
+ 3. Leave **0** for "Unallocated space before"
+ 4. Press ok
+![mini-tool-partitio-wizard](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/windows/mini_tool_partition_wizard/5.png)
+9. Congratulations!!! Your SDCard is ready to copy the [sdcard_latest.zip](http://update.fabtotum.com/colibri/armhf/images/sdcard_latest.zip) content to it.
+![mini-tool-partitio-wizard](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/windows/mini_tool_partition_wizard/5.png)
+
 
 # Mac
 
