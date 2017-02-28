@@ -28,7 +28,7 @@ The standard formatting tools built into Windows are limited, as they only allow
  4. Press ok
 ![mini-tool-partitio-wizard](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/windows/mini_tool_partition_wizard/5.png)
 9. Congratulations!!! Your SDCard is ready to copy the [sdcard_latest.zip](http://update.fabtotum.com/colibri/armhf/images/sdcard_latest.zip) content to it.
-![mini-tool-partitio-wizard](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/windows/mini_tool_partition_wizard/5.png)
+![mini-tool-partitio-wizard](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/windows/mini_tool_partition_wizard/6.png)
 
 
 # Mac
