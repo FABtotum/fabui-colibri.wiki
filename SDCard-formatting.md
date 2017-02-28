@@ -7,7 +7,7 @@ To be able to use the new FABUI system you need to use an SDCard that is at leas
 * If your computer does not have an SD card port built-in, you can use an external USB card reader that plugs into any USB port on your computer
 
 Select your operating system:
-* Window
+* [Windows](https://github.com/FABtotum/fabui-colibri/wiki/SDCard-formatting#windows)
 * Mac
 * Linux
 
