@@ -1,5 +1,5 @@
 # General
-To be able to use the new FABUI system you need to use an SDCard that is at least **4GB**. The SDCard has to have one partition that is as big as the SDCard and is formatted to **FAT32** filesystem.
+To be able to use the new FABUI system you need to use an SD card that is at least **4GB**. The SD card has to have one partition that is as big as the SD card and is formatted to **FAT32** filesystem.
 
 ### Connect the SD card to your computer
 * If your computer has an SD card slot you can insert the SD card directly into the port.
@@ -7,38 +7,60 @@ To be able to use the new FABUI system you need to use an SDCard that is at leas
 * If your computer does not have an SD card port built-in, you can use an external USB card reader that plugs into any USB port on your computer
 
 Select your operating system:
-* [Windows](https://github.com/FABtotum/fabui-colibri/wiki/SDCard-formatting#windows)
-* [Mac](https://github.com/FABtotum/fabui-colibri/wiki/SDCard-formatting#mac)
-* [Linux](https://github.com/FABtotum/fabui-colibri/wiki/SDCard-formatting#linux)
+* [Windows](https://github.com/FABtotum/fabui-colibri/wiki/SD card-formatting#windows)
+* [Mac](https://github.com/FABtotum/fabui-colibri/wiki/SD card-formatting#mac)
+* [Linux](https://github.com/FABtotum/fabui-colibri/wiki/SD card-formatting#linux)
 
 # Windows
-The standard formatting tools built into Windows are limited, as they only allow partitions up to 32GB to be formatted as FAT32, so to format a 64GB partition as FAT32 you need to use a third-party formatting tool such as [ MiniTool Partition Wizard Free Edition](http://www.minitool.com/partition-manager/partition-wizard-home.html) and [ EaseUS Partition Master Free](http://www.easeus.com/partition-manager/epm-free.html) which are "home user" versions of fully featured partition editor tools, and so not as straightforward to use
+The standard formatting tools built into Windows are not producing SD cards that work well with RaspberryPi, therefore use a third-party formatting tool such as [ MiniTool Partition Wizard Free Edition](http://www.minitool.com/partition-manager/partition-wizard-home.html) or [ EaseUS Partition Master Free](http://www.easeus.com/partition-manager/epm-free.html). EaseUS Partition Master Free has a "home user" versions of fully featured partition editor tools which is not as straightforward to use.
 
-### MiniTool Partition Wizard Free Edition
-1. Download latest version [here](http://www.minitool.com/partition-manager/partition-wizard-home.html) and install it
-2. Connect the sd card to your computer 
-3. Launch MiniTool Partition Wizard Free Edition
+## MiniTool Partition Wizard Free Edition
+
+### Step 1 - Get the tool
+Download latest version [here](http://www.minitool.com/partition-manager/partition-wizard-home.html) and install it
+
+### Step 2 - Delete all partitions
+Connect the SD card to your computer and launch MiniTool Partition Wizard Free Edition.
+
+Locate your SD card (**Disk 3** in this example, use the right disk number for you in the following steps).
+
 ![mini-tool-partitio-wizard](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/windows/mini_tool_partition_wizard/1.png)
-4. Locate your sd card (**Disk 3** in the example) and click on it with right button of the mouse
-5. Click on "Delete All partitions" and confirm it by clicking on "Yes"
+
+Do a right-click with the mouse on **Disk 3** to get a menu, then click on **Delete All partitions** and confirm by pressing the **Yes** button.
+
 ![mini-tool-partitio-wizard](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/windows/mini_tool_partition_wizard/2.png)
-6. Now the sd card is ready to be formatted
+
+Wait until the process finishes. **Disk 3** should now be **(Unallocated)**.
+
 ![mini-tool-partitio-wizard](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/windows/mini_tool_partition_wizard/3.png)
-7. Click with right-click of the mouse in highlighted partition with "Unallocated" label and select "Create"
+
+### Step 3 - Format partition to FAT32
+
+Right-click with the mouse on **Disk 3** that is now marked as **(Unallocated)** and in the menu select **Create**.
+
 ![mini-tool-partitio-wizard](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/windows/mini_tool_partition_wizard/4.png)
-8. Now is time to crate the new partition
- 1. Select "**FAT32**" as File System
- 2. Insert "**boot**" for the partition label
- 3. Leave **0** for "Unallocated space before"
- 4. Press ok
+
+A new window will open and here you will configure the partition
+* Select **FAT32** as File System
+* Set **BOOT** for the partition label
+* **Unallocated space before** must be set to **0**. 
+
+When you made sure all fields have the right values press **OK**.
+
+> **Unallocated space before** is a crucial setting because without it partitions will not be properly create when you boot for the first time.
+
 ![mini-tool-partitio-wizard](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/windows/mini_tool_partition_wizard/5.png)
-9. Now press "Apply" button
+
+All preparations are done now, only thing left is to press **Apply** button and confirm the operation with **Yes**.
+
 ![mini-tool-partitio-wizard](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/windows/mini_tool_partition_wizard/6.png)
-10. Press "Yes" to confirm
-![mini-tool-partitio-wizard](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/windows/mini_tool_partition_wizard/7.png)
-11. Wait for the operations to end..
+
+Wait for the operations to finish.
+
 ![mini-tool-partitio-wizard](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/windows/mini_tool_partition_wizard/8.png)
-12. Congratulations!!! Your SDCard is ready to copy the [sdcard_latest.zip](http://update.fabtotum.com/colibri/armhf/images/sdcard_latest.zip) content to it.
+
+### Step 5 - Done
+Congratulations!!! Your SD card is ready to copy the [sdcard_latest.zip](http://update.fabtotum.com/colibri/armhf/images/sdcard_latest.zip) content to it.
 
 # Mac
 1. Open "Disk Utility"
@@ -46,33 +68,33 @@ The standard formatting tools built into Windows are limited, as they only allow
 2. Locate your SD card and click "Erase"
 ![mac-2](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/mac/2.png)
 3. Now is time to create the new partition
- 1. set "**boot**" as Name
+ 1. set "**BOOT**" as Name
  2. select "**MS-DOS (FAT)**" as file system
  3. select "**Master Boot Record**" for the scheme
  4. presso "Erase"
 ![mac-3](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/mac/3.png)
 4. Wait for the operations to end..
 ![mac-4](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/mac/4.png)
-5. Congratulations!!! Your SDCard is ready to copy the [sdcard_latest.zip](http://update.fabtotum.com/colibri/armhf/images/sdcard_latest.zip) content to it.
+5. Congratulations!!! Your SD card is ready to copy the [sdcard_latest.zip](http://update.fabtotum.com/colibri/armhf/images/sdcard_latest.zip) content to it.
 
 # Linux
 ### From graphical interface
 
 #### Step 1 - Start Disks Utility
-You can prepare your SDCard from the graphical user interface. Go to your application menu. Under **Utilities** find **Disks** and click.
+You can prepare your SD card from the graphical user interface. Go to your application menu. Under **Utilities** find **Disks** and click.
 
 ![Disks](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/linux/linux_gui_1.png)
 
 #### Step 2 - Un-mount partitions
-Find your SDCard in the list and click on it.
-If your SDCard already has some content it will be necessary to un-mount all the partitions before continuing. You can do this by clicking the ![stop](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/linux/button_2.png) button. Make sure that partition says "**Not Mounted**".
-Repeat this step for all partitions on yur SDCard.
+Find your SD card in the list and click on it.
+If your SD card already has some content it will be necessary to un-mount all the partitions before continuing. You can do this by clicking the ![stop](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/linux/button_2.png) button. Make sure that partition says "**Not Mounted**".
+Repeat this step for all partitions on yur SD card.
 
 ![Disks](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/linux/linux_gui_2.png)
 ![Disks](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/linux/linux_gui_4.png)
 
 ### Step 3 - Create new partition table
-Now we are going to erase all partitions from the SDCard. Click on the ![stop](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/linux/button_1.png) button and select **Format...**
+Now we are going to erase all partitions from the SD card. Click on the ![stop](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/linux/button_1.png) button and select **Format...**
 
 ![Disks](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/linux/linux_gui_5.png)
 
@@ -81,7 +103,7 @@ A new window will appear. It's important to set **Prtitioning** to **Compatible 
 ![Disks](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/linux/linux_gui_6.png)
 
 #### Step 4 - Format partition to FAT32
-The SDCard is almost ready now. Final thing is to create a FAT32 partition over the full SDCard size. Click on the **+** button.
+The SD card is almost ready now. Final thing is to create a FAT32 partition over the full SD card size. Click on the **+** button.
 ![Disks](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/linux/linux_gui_8.png)
 
 Make sure:
@@ -92,31 +114,31 @@ Now click **Create** button and wait until the process is finished.
 ![Disks](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/linux/linux_gui_9.png)
 
 #### Step 5 - Done
-Congratulations!!! Your SDCard is ready to copy the [sdcard_latest.zip](http://update.fabtotum.com/colibri/armhf/images/sdcard_latest.zip) content to it.
+Congratulations!!! Your SD card is ready to copy the [sdcard_latest.zip](http://update.fabtotum.com/colibri/armhf/images/sdcard_latest.zip) content to it.
 
 ### From command line
 
-#### Step 1 - Identify SDCard device
-First we need to identify which device the SDCard is mapped to. Insert your SDCard into your computer and run the following command
+#### Step 1 - Identify SD card device
+First we need to identify which device the SD card is mapped to. Insert your SD card into your computer and run the following command
 
 `dmesg | tail -n 15`
 
-In the output look for lines that look line the ones below. In this case the SDCard device turned out to be **sdc**. In the following steps we will use this value. If your SDCard device is different, replace **sdc** with the one you have.
+In the output look for lines that look line the ones below. In this case the SD card device turned out to be **sdc**. In the following steps we will use this value. If your SD card device is different, replace **sdc** with the one you have.
 
     [11197.155999] sd 9:0:0:0: [sdc] 15126528 512-byte logical blocks: (7.74 GB/7.21 GiB)
     [11197.161799]  sdc: sdc1 sdc2 sdc3 sdc4 < sdc5 sdc6 >
 
 #### Step 2 - Un-mount partitions
-As the SDCard might have some content on it, there is a big chance the partitions were automatically mounted. Before we make any changes we need to un-mount all the SDCard partitions.
+As the SD card might have some content on it, there is a big chance the partitions were automatically mounted. Before we make any changes we need to un-mount all the SD card partitions.
 
-This command will look for the mounted SDCard partitions and un-mount them all.
+This command will look for the mounted SD card partitions and un-mount them all.
 
 `mount | grep /dev/sdc | awk '{print $1}' | xargs sudo umount`
 
-If you get a `umount` usage output it means your SDCard partitions were not mount and you can continue to *Stap 3*.
+If you get a `umount` usage output it means your SD card partitions were not mount and you can continue to *Stap 3*.
 
 #### Step 3 - Create new partition table
-To make sure that we have only one partition we need to erase all existing partitions from the SDCard and create only one that we are going to use later.
+To make sure that we have only one partition we need to erase all existing partitions from the SD card and create only one that we are going to use later.
 
 To do this run the following command
 
@@ -133,7 +155,7 @@ Now type **o** and press the *ENTER* key. This will erase the partition table an
     Command (m for help): o
     Created a new DOS disklabel with disk identifier 0xa143fda9.
 
-Next we need to create one partition that will span over the whole SDCard.
+Next we need to create one partition that will span over the whole SD card.
 
 To do this type **n** and **5x** *ENTER* key
 
@@ -174,7 +196,7 @@ The output should look similar to the one below with only one partition **/dev/s
     Device     Boot Start     End Sectors  Size Id Type
     /dev/sdc1        2048 7821311 7819264  3,7G  b W95 FAT32
 
-To write the settings to the SDCard do the followin.
+To write the settings to the SD card do the followin.
 
 Type **w** and press the *ENTER* key.
 
@@ -191,5 +213,5 @@ To do that run the following command.
 `sudo mkfs.vfat /dev/sdc1 -n BOOT -F 32`
 
 #### Step 5 - Done
-Congratulations!!! You have made it this far. Your SDCard is ready to copy the [sdcard_latest.zip](http://update.fabtotum.com/colibri/armhf/images/sdcard_latest.zip) content to it.
+Congratulations!!! You have made it this far. Your SD card is ready to copy the [sdcard_latest.zip](http://update.fabtotum.com/colibri/armhf/images/sdcard_latest.zip) content to it.
 
