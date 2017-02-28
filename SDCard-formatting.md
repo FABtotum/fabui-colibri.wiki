@@ -41,6 +41,19 @@ The standard formatting tools built into Windows are limited, as they only allow
 12. Congratulations!!! Your SDCard is ready to copy the [sdcard_latest.zip](http://update.fabtotum.com/colibri/armhf/images/sdcard_latest.zip) content to it.
 
 # Mac
+1. Open "Disk Utility"
+![mac-1](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/mac/1.png)
+2. Locate your SD card and click "Erase"
+![mac-2](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/mac/2.png)
+3. Now is time to create the new partition
+ 1. set "**boot**" as Name
+ 2. select "**MS-DOS (FAT)**" as file system
+ 3. select "**Master Boot Record**" for the scheme
+ 4. presso "Erase"
+![mac-3](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/mac/3.png)
+4. Wait for the operations to end..
+![mac-4](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/mac/4.png)
+5. Congratulations!!! Your SDCard is ready to copy the [sdcard_latest.zip](http://update.fabtotum.com/colibri/armhf/images/sdcard_latest.zip) content to it.
 
 # Linux
 ### From graphical interface
