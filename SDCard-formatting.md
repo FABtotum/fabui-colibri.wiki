@@ -63,19 +63,32 @@ Wait for the operations to finish.
 Congratulations!!! Your SD card is ready to copy the [sdcard_latest.zip](http://update.fabtotum.com/colibri/armhf/images/sdcard_latest.zip) content to it.
 
 # Mac
-1. Open "Disk Utility"
+## From graphical interface
+### Step 1 - Open Disk Utility
+
 ![mac-1](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/mac/1.png)
-2. Locate your SD card and click "Erase"
+
+### Step 2 - Create one FAT32 partition
+
+Locate your SD card and click **Erase**
+
 ![mac-2](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/mac/2.png)
-3. Now is time to create the new partition
- 1. set "**BOOT**" as Name
- 2. select "**MS-DOS (FAT)**" as file system
- 3. select "**Master Boot Record**" for the scheme
- 4. presso "Erase"
+
+A new window will open. Configure the parameters as follows:
+* Set **Name** to **BOOT**
+* Set **Format** to **MS-DOS (FAT)**
+* For the **Sheme** select **Master Boot Record**
+
+Make sure all parameters are correct and press **Erase**.
+
 ![mac-3](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/mac/3.png)
-4. Wait for the operations to end..
+
+Wait for the operations to finish and click **Done**.
+
 ![mac-4](https://github.com/FABtotum/fabui-colibri/blob/wiki/images/mac/4.png)
-5. Congratulations!!! Your SD card is ready to copy the [sdcard_latest.zip](http://update.fabtotum.com/colibri/armhf/images/sdcard_latest.zip) content to it.
+
+### Step 5 - Done
+Congratulations!!! Your SD card is ready to copy the [sdcard_latest.zip](http://update.fabtotum.com/colibri/armhf/images/sdcard_latest.zip) content to it.
 
 # Linux
 ### From graphical interface
