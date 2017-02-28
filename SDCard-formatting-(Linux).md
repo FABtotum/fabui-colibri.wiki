@@ -1,2 +1,0 @@
-## From graphical interface
-
