@@ -1,5 +1,3 @@
-# Tips and tricks
-
 ## System recovery 
 
 The Colibri OS makes sure that your system stays functional even when the system is power off without a shutdown.
