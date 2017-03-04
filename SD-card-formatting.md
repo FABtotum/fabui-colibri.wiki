@@ -7,9 +7,9 @@ To be able to use the new FABUI system you need to use an SD card that is at lea
 * If your computer does not have an SD card port built-in, you can use an external USB card reader that plugs into any USB port on your computer
 
 Select your operating system:
-* [Windows](https://github.com/FABtotum/fabui-colibri/wiki/SDCard-formatting#windows)
-* [Mac](https://github.com/FABtotum/fabui-colibri/wiki/SDCard-formatting#mac)
-* [Linux](https://github.com/FABtotum/fabui-colibri/wiki/SDCard-formatting#linux)
+* [Windows](https://github.com/FABtotum/fabui-colibri/wiki/SD-card-formatting#windows)
+* [Mac](https://github.com/FABtotum/fabui-colibri/wiki/SD-card-formatting#mac)
+* [Linux](https://github.com/FABtotum/fabui-colibri/wiki/SD-card-formatting#linux)
 
 # Windows
 The standard formatting tools built into Windows are not producing SD cards that work well with RaspberryPi, therefore use a third-party formatting tool such as [ MiniTool Partition Wizard Free Edition](http://www.minitool.com/partition-manager/partition-wizard-home.html) or [ EaseUS Partition Master Free](http://www.easeus.com/partition-manager/epm-free.html). EaseUS Partition Master Free has a "home user" versions of fully featured partition editor tools which is not as straightforward to use.
