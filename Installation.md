@@ -5,4 +5,4 @@
 * Insert the SD Card into the slot of the FABtotum
 * Connect to the FABtotum via Ethernet cable
 * Turn on the FABtotum
-* Wait for the leds to became blue and open a web browser and in the address bar type 169.254.1.2
+* Wait for the LEDs to turn blue, open a web browser and in the address bar type 169.254.1.2
