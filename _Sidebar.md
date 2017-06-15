@@ -7,3 +7,4 @@
 
 **Bundles**
 * [fabui](https://github.com/FABtotum/fabui-colibri/wiki/Fabui)
+* [core](https://github.com/FABtotum/fabui-colibri/wiki/Core)
