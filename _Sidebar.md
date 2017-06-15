@@ -6,4 +6,4 @@
 * [Tips & Tricks](https://github.com/FABtotum/fabui-colibri/wiki/Tips-and-Tricks)
 
 **Bundles**
-*[fabui](https://github.com/FABtotum/fabui-colibri/wiki/Fabui)
+* [fabui](https://github.com/FABtotum/fabui-colibri/wiki/Fabui)
