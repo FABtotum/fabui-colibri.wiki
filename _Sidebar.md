@@ -8,3 +8,13 @@
 **Bundles**
 * [fabui](https://github.com/FABtotum/fabui-colibri/wiki/Fabui)
 * [core](https://github.com/FABtotum/fabui-colibri/wiki/Core)
+* [kernel](https://github.com/FABtotum/fabui-colibri/wiki/kernel)
+* [web](https://github.com/FABtotum/fabui-colibri/wiki/web)
+* [libs](https://github.com/FABtotum/fabui-colibri/wiki/libs)
+* [python](https://github.com/FABtotum/fabui-colibri/wiki/python)
+* [python-extra](https://github.com/FABtotum/fabui-colibri/wiki/python-extra)
+* [network](https://github.com/FABtotum/fabui-colibri/wiki/network)
+* [network-extra](https://github.com/FABtotum/fabui-colibri/wiki/network-extra)
+* [scentific](https://github.com/FABtotum/fabui-colibri/wiki/scentific)
+* [tools](https://github.com/FABtotum/fabui-colibri/wiki/tools)
+* [rpi](https://github.com/FABtotum/fabui-colibri/wiki/rpi)
