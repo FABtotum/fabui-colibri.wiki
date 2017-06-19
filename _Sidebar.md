@@ -18,3 +18,4 @@
 * [scentific](https://github.com/FABtotum/fabui-colibri/wiki/scentific)
 * [tools](https://github.com/FABtotum/fabui-colibri/wiki/tools)
 * [rpi](https://github.com/FABtotum/fabui-colibri/wiki/rpi)
+* [samples](https://github.com/FABtotum/fabui-colibri/wiki/samples)
