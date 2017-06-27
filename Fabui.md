@@ -1,4 +1,8 @@
 ## changelog
+#### 1.0.4 (2017-07-27)
+    fix for issue #189
+    added test area button for probing scan
+    general bugfixes
 #### 1.0.3 (2017-06-19)
     Added samples for the Printing Pro Head
     Network backend improvements
