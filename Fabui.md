@@ -1,4 +1,6 @@
 ## changelog
+#### 1.0.5.1 (2017-07-06) (Hotfix)
+    Fixed javascript bug with top bar temperature sliders
 #### 1.0.5 (2017-07-06)
     Improved firmware error handling
     Added load/unload spool instructions for the Printing Pro Head
@@ -16,7 +18,6 @@
     added safety permission reset
 #### 1.0.1 (2017-06-14)
     Fixed python wrong indentation in update procedure
-
 #### 1.0.0 (2017-06-13)
     Official full release
 
