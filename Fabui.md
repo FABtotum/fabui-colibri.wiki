@@ -1,4 +1,9 @@
 ## changelog
+#### 1.0.5 (2017-07-06)
+    Improved firmware error handling
+    Added load/unload spool instructions for the Printing Pro Head
+    Added control that ignores homing gcodes (G27, G28, G29) during printing task
+    General bugfixes
 #### 1.0.4 (2017-06-27)
     fix for issue #189
     added test area button for probing scan
