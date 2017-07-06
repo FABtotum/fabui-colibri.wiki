@@ -1,5 +1,5 @@
 ## changelog
-#### 1.0.4 (2017-07-27)
+#### 1.0.4 (2017-06-27)
     fix for issue #189
     added test area button for probing scan
     general bugfixes
