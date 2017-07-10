@@ -5,6 +5,7 @@
     Improved firmware error handling
     Added load/unload spool instructions for the Printing Pro Head
     Added control that ignores homing gcodes (G27, G28, G29) during printing task
+    Added automatically plugin installation depending on installed head
     General bugfixes
 #### 1.0.4 (2017-06-27)
     fix for issue #189
