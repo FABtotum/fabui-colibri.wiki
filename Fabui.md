@@ -1,8 +1,8 @@
 ## changelog
 #### 1.0.6 (2017-07-13)
-    Fixed partition destination for scan images and results
-    added "Drop files" option in make for quick tasks
-    added button "Save & Install" for head management
+    Fixed partition destination for scan's images and results
+    Added "Drop files" option in make for quick tasks
+    Added button "Save & Install" in head management
     General html improvements
     General bugfixes
 #### 1.0.5.1 (2017-07-06) (Hotfix)
