@@ -1,4 +1,10 @@
 ## changelog
+#### 1.0.6 (2017-07-13)
+    Fixed partition destination for scan images and results
+    added "Drop files" option in make for quick tasks
+    added button "Save & Install" for head management
+    General html improvements
+    General bugfixes
 #### 1.0.5.1 (2017-07-06) (Hotfix)
     Fixed javascript bug with top bar temperature sliders
 #### 1.0.5 (2017-07-06)
