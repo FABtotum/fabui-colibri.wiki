@@ -1,4 +1,10 @@
 ## changelog
+#### 1.0.6.1 (2017-07-18)
+    Added new hardware version for PRO units
+    Updated Italian translation
+    Improved Z height override management (saved runtime)
+    General HTML improvements
+    General bug fixes
 #### 1.0.6 (2017-07-13)
     Fixed partition destination for scan's images and results
     Added "Drop files" option in make for quick tasks
