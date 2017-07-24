@@ -21,5 +21,5 @@
 * [samples](https://github.com/FABtotum/fabui-colibri/wiki/samples)
 
 **Plugins**
-* [controller.php](https://github.com/FABtotum/fabui-colibri/wiki/plugin_controller_php)
+* [controller.php](https://github.com/FABtotum/fabui-colibri/wiki/Plugin-Controller)
 * [meta.json](https://github.com/FABtotum/fabui-colibri/wiki/Plugin-Meta)
