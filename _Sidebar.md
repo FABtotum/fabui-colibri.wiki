@@ -22,4 +22,4 @@
 
 **Plugins**
 * [controller.php](https://github.com/FABtotum/fabui-colibri/wiki/plugin_controller_php)
-* [meta.json](https://github.com/FABtotum/fabui-colibri/wiki/plugin_meta_json)
+* [meta.json](https://github.com/FABtotum/fabui-colibri/wiki/Plugin-Meta)
