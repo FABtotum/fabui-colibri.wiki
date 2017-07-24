@@ -19,3 +19,7 @@
 * [tools](https://github.com/FABtotum/fabui-colibri/wiki/tools)
 * [rpi](https://github.com/FABtotum/fabui-colibri/wiki/rpi)
 * [samples](https://github.com/FABtotum/fabui-colibri/wiki/samples)
+
+**Plugins**
+* [controller.php](https://github.com/FABtotum/fabui-colibri/wiki/plugin_controller_php)
+* [meta.json](https://github.com/FABtotum/fabui-colibri/wiki/plugin_meta_json)
