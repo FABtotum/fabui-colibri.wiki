@@ -1,4 +1,14 @@
 ## changelog
+#### 1.0.7 (2017-08-10)
+    Switched network manager to Connman
+    Added priority logic for updates
+    Fixed Maximum feedrates settings
+    Fixed Z height override management (avoided double override when task finished)
+    Changed "delete" logic for projects and files to preserve history
+    Added "Advanced settings" filter for heads and feeder profiles management
+    Added button "Save & Configure" in feeder profiles management
+    General HTML improvements
+    General bug fixes
 #### 1.0.6.1 (2017-07-18)
     Added new hardware version for PRO units
     Updated Italian translation
