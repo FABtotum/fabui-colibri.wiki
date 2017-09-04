@@ -1,4 +1,10 @@
 ## changelog
+#### 1.0.8 (2017-09-04)
+    General bugfixes and improvements to the connection manager
+    Added automatic safety door management when pausing and resuming a task
+    Fixed JSON import for custom heads
+    General bug fixes
+    General improvements
 #### 1.0.7 (2017-08-10)
     Switched network manager to Connman
     Added priority logic for updates
