@@ -1,4 +1,6 @@
 ## changelog
+#### 1.0.3 (2017-09-04)
+    Connman updated to 1.35
 #### 1.0.3 (2017-07-17)
     Added AP support for wpa_supplicant
 #### 1.0.2 (2017-06-13)
