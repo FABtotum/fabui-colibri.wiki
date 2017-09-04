@@ -1,6 +1,6 @@
 ## changelog
 #### 1.0.8 (2017-09-04)
-    General bugfixes and improvements to the connection manager
+    General bug fixes and improvements to the connection manager
     Added automatic safety door management when pausing and resuming a task
     Fixed JSON import for custom heads
     General bug fixes
