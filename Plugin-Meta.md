@@ -2,7 +2,7 @@ Every plugin must have a `meta.json` file as it contains all the info needed to 
 
 ```
 {
-    "description": "Rotating scan bed addon", 
+    "description": "Example plugin", 
     "hooks": [], 
     "required_bundles": [], 
     "icon": "", 
