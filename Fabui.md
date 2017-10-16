@@ -1,4 +1,11 @@
 ## changelog
+#### 1.0.9 (2017-10-16)
+    Improved error handling during bed calibration process
+    Fixed potential "Database Lock" error
+    Improved Internet Explorer compatibility
+    Improved dashboard and head management look and feel
+    General bug fixes
+    General improvements
 #### 1.0.8 (2017-09-04)
     General bug fixes and improvements to the connection manager
     Added automatic safety door management when pausing and resuming a task
