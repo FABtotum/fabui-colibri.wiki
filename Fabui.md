@@ -1,4 +1,7 @@
 ## changelog
+#### 1.0.9.1 (2017-10-23) (hotfix)
+     Fixed uploaded file recognition
+     General bug fixes
 #### 1.0.9 (2017-10-16)
     Improved error handling during bed calibration process
     Fixed potential "Database Lock" error
