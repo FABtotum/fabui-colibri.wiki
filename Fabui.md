@@ -1,4 +1,11 @@
 ## changelog
+#### 1.1.0 (2017-11-09)
+    Introduced FABID
+    Introduced CAM toolbox
+    Fixed reset password procedure
+    Fixed "testing probing area" procedure
+    General improvements
+    General bug fixes
 #### 1.0.9.1 (2017-10-23) (hotfix)
      Fixed uploaded file recognition
      General bug fixes
