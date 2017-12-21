@@ -1,4 +1,14 @@
 ## changelog
+#### 1.1.1 (2017-12-21)
+    Introduced Laser Head Pro
+    Added Laser Head Pro engraving profiles in CAM toolbox
+    Improved communications and responsiveness with my.fabtotum.com
+    Added notification settings tab for email management on account page
+    Added change password tab on account page
+    Added homing XY when resuming a paused print
+    Improved email's layout
+    General improvements
+    General bug fixes
 #### 1.1.0 (2017-11-09)
     Introduced FABID
     Introduced CAM toolbox
