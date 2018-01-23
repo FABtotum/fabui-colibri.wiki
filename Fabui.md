@@ -1,4 +1,15 @@
 ## changelog
+#### 1.1.2 (2018-01-23)
+    CAM toolbox: added selectable "cut" option for dxf file's layers
+    CAM toolbox: added "latest uploaded files" list and UI improvements
+    Laser heads: Z focusing distance now can be changed up to 20mm
+    Added safety checks to Maintenance modules
+    Added plugins tab in updates center
+    Fixed plugin creation template
+    Added "idle timeout" input in "Settings>Hardware>Safety"
+    Increased web pages timeout session
+    General improvements
+    General bug fixes
 #### 1.1.1 (2017-12-21)
     Introduced Laser Head Pro
     Added Laser Head Pro engraving profiles in CAM toolbox
