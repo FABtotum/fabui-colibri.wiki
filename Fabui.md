@@ -2,6 +2,7 @@
 #### 1.1.3 (2018-04-03)
     Introduced PRISM module (available with further updates)
     Updated Printing Head Pro settings profile to handle new upcoming silent heads (needs also firmware update)
+    Head/Module installation improved and speeded
     Fixed login procedure especially for guest users
     Added "SSL ignore" option for remote requests that were causing problems on some networks
     Added users list page in "Settings" menu
