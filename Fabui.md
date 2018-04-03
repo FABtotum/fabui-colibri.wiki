@@ -1,4 +1,17 @@
 ## changelog
+#### 1.1.3 (2018-04-03)
+    Introduced PRISM module (available with further updates)
+    Updated Printing Head Pro settings profile to handle new upcoming silent heads (needs also firmware update)
+    Fixed login procedure especially for guest users
+    Added "SSL ignore" option for remote requests that were causing problems on some networks
+    Added users list page in "Settings" menu
+    Language select moved to "System Info" page
+    Improved scan tasks by clearing temp folders to prevent disk consuming space
+    Added filament extrusion before resuming a print
+    Fixed and improved updates tasks when not enough disk space left
+    Fixed history and stats views
+    General improvements
+    General bug fixes
 #### 1.1.2 (2018-01-23)
     CAM toolbox: added selectable "cut" option for dxf file's layers
     CAM toolbox: added "latest uploaded files" list and UI improvements
@@ -14,8 +27,8 @@
     Introduced Laser Head Pro
     Added Laser Head Pro engraving profiles in CAM toolbox
     Improved communications and responsiveness with my.fabtotum.com
-    Added notification settings tab for email management on account page
-    Added change password tab on account page
+    Added notification settings tab for email management on the account page
+    Added change password tab on the account page
     Added homing XY when resuming a paused print
     Improved email's layout
     General improvements
@@ -48,7 +61,7 @@
     Added priority logic for updates
     Fixed Maximum feedrates settings
     Fixed Z height override management (avoided double override when task finished)
-    Changed "delete" logic for projects and files to preserve history
+    Changed "delete" logic for projects and files to preserve the history
     Added "Advanced settings" filter for heads and feeder profiles management
     Added button "Save & Configure" in feeder profiles management
     General HTML improvements
@@ -70,7 +83,7 @@
 #### 1.0.5 (2017-07-06)
     Improved firmware error handling
     Added load/unload spool instructions for the Printing Pro Head
-    Added control that ignores homing gcodes (G27, G28, G29) during printing task
+    Added a control that ignores homing gcodes (G27, G28, G29) during printing task
     Added automatically plugin installation depending on installed head
     General bugfixes
 #### 1.0.4 (2017-06-27)
