@@ -1,4 +1,6 @@
 ## changelog
+#### 1.1.3.1 (2018-04-05)
+    Fixed not extrusion bug after resuming a paused print
 #### 1.1.3 (2018-04-03)
     Introduced PRISM module (available with further updates)
     Updated Printing Head Pro settings profile to handle new upcoming silent heads (needs also firmware update)
