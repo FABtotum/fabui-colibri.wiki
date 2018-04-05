@@ -1,4 +1,6 @@
 ## changelog
+#### 1.1.3.2 (2018-04-05)
+    Fixed unload spool procedure that was not heating the nozzle
 #### 1.1.3.1 (2018-04-05)
     Fixed not extrusion bug after resuming a paused print
 #### 1.1.3 (2018-04-03)
