@@ -1,4 +1,8 @@
 ## changelog
+#### 1.1.4 (2018-05-07)
+    Added new hardware versions for upcoming silent PRO units
+    General improvements
+    General bug fixes
 #### 1.1.3.2 (2018-04-05)
     Fixed unload spool procedure that was not heating the nozzle
 #### 1.1.3.1 (2018-04-05)
