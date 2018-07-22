@@ -1,4 +1,8 @@
 ## changelog
+#### 1.1.5 (2018-07-22)
+    Disabled fabid
+    General improvements
+    General bug fixes
 #### 1.1.4 (2018-05-07)
     Added new hardware versions for upcoming silent PRO units
     General improvements
